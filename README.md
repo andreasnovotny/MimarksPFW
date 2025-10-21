@@ -1,5 +1,5 @@
-# MimarksPFW
-## Checklist: Mimimum Information about a Marker gene sequence - Pelagic Food Webs
+# Mimimum Information about a Marker gene sequence - Pelagic Food Webs
+## Checklist: MimarksPFW
 
 #### *Andreas Novotny*
 **Stockholm University Library**
