@@ -27,6 +27,8 @@ associated gut content) is sequenced in parallel.
 
 ## Checklist description
 
+The checklist is defined in the tab separated UTF8-encoded table `MimarksPFW_checklist.txt`. Checklist items are described with the following variables:
+
 - `Structured comment name` name of a checklist item as it will appear in GenBank structured comments
 - `Item` full name of item as it appears in the publication
 - `Descriptor object` what part of the research project is being described? The checklist is organized so that data is entered in the order that it is being collected: Information about 1. Environment, 2. Sampling, 3. Prey sorting or dissection, 4. DNA extraction, 5. Library preparation, 6. Sequencing, and 7. Basic analysis, and 8. References to published raw data.
@@ -36,6 +38,8 @@ associated gut content) is sequenced in parallel.
 - `Example` examples of values for an item.
 - `Condition` weather the item is mandatory, conditional or optional
 - `MIXS ID` the unique identifier of an item as a CURIE (compact URI). 'MIXS:' expands to https://w3id.org/gensc/mixs/"
+
+This directory also contain the checklist in the file `MimarksPFW_template.xlsx` intended to be used as a data template research data.
 
 ## Values and Units
 
